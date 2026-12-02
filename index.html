@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>我的知识库</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <!-- Docsify 4.13.1 已放在 lib/ 目录，不依赖外部 CDN，国内打开更快 -->
+  <link rel="stylesheet" href="lib/themes/vue.css">
+  <style>
+    body, .markdown-section {
+      font-family: -apple-system, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;
+    }
+    code, pre { font-family: Consolas, "Courier New", monospace; }
+    .markdown-section { max-width: 960px; }
+    .markdown-section img { max-width: 100%; }
+  </style>
+</head>
+<body>
+  <div id="app">加载中…</div>
+  <script>
+    window.$docsify = {
+      name: '我的知识库',
+      loadSidebar: true,          // 读取 _sidebar.md 作为侧边栏
+      alias: { '/.*/_sidebar.md': '/_sidebar.md' },  // 所有子目录共用根目录的侧边栏
+      subMaxLevel: 3,             // 侧边栏显示到三级标题
+      auto2top: true,
+      search: {
+        placeholder: '搜索笔记',
+        noData: '没有找到结果',
+        depth: 3
+      }
+    }
+  </script>
+  <script src="lib/docsify.min.js"></script>
+  <script src="lib/plugins/search.min.js"></script>
+  <script src="lib/plugins/zoom-image.min.js"></script>
+</body>
+</html>
