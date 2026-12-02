@@ -1,13 +1,14 @@
 @echo off
 chcp 65001 >nul
 cd /d "%~dp0"
+for /f %%i in ('powershell -NoProfile -Command "Get-Date -Format 'yyyy-MM-dd HH:mm'"') do set NOW=%%i
+for /f "tokens=2" %%i in ('powershell -NoProfile -Command "Get-Date -Format 'yyyy-MM-dd HH:mm'"') do set NOW=%NOW% %%i
 
 echo ===== 1/3 提交本地修改 =====
 git add -A
 git diff --cached --quiet
 if errorlevel 1 (
-  for /f "tokens=1-3 delims=/-. " %%a in ("%date%") do set D=%%a-%%b-%%c
-  git commit -m "更新笔记 %D% %time:~0,5%"
+  git commit -m "更新笔记 %NOW%"
 ) else (
   echo 本地没有新的修改。
 )
