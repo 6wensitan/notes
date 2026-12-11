@@ -1,6 +1,7 @@
 - [首页](/)
 - BarCode-Project
   - [标签打印功能 开发技术文档](BarCode-Project/标签打印功能%20开发技术文档.md)
+  - [辅料标签打印](BarCode-Project/辅料标签打印.md)
   - [贵港服务器-标签打印](BarCode-Project/贵港服务器-标签打印.md)
   - [原纸标签打印-数据表字段信息](BarCode-Project/数据表字段信息.md)
 - ItemDoc-Project
