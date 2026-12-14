@@ -8,3 +8,5 @@
   - [单证系统功能清单](ItemDoc-Project/单证功能清单1204.md)
 - 工作日志
   - [2026年12月 部署工作日志](工作日志/2026-12.md)
+  - [文件路径 示例（ Windows配置D:/ruoyi/uploadPath，Linux配置 /home/ruoyi/uploadPath）](工作日志/系统打包合集.md)
+  - [指令合集](工作日志/指令合集.md)
