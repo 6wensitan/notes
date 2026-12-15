@@ -13,10 +13,10 @@ function Get-Title($file) {
   return [System.IO.Path]::GetFileNameWithoutExtension($file.Name)
 }
 
-# 转成网页用的相对路径：反斜杠换成斜杠，空格转义
+# 转成网页用的绝对路径（以 / 开头，配合 relativePath: true 使用）：反斜杠换成斜杠，空格转义
 function Get-Link($fullPath) {
   $rel = $fullPath.Substring($root.Length).TrimStart('\', '/') -replace '\\', '/'
-  return ($rel -replace ' ', '%20')
+  return ('/' + ($rel -replace ' ', '%20'))
 }
 
 function Add-Dir($dir, $indent, $lines) {
