@@ -4,6 +4,8 @@
   - [标签打印功能 开发技术文档](/BarCode-Project/标签打印功能%20开发技术文档.md)
   - [辅料标签打印](/BarCode-Project/辅料标签打印.md)
   - [贵港服务器-标签打印](/BarCode-Project/贵港服务器-标签打印.md)
+  - [南沙外采批量打印总结](/BarCode-Project/南沙批量打印总结.md)
+  - [南沙外采一次打印多张](/BarCode-Project/南沙外采批量打印.md)
   - [原纸标签打印-数据表字段信息](/BarCode-Project/数据表字段信息.md)
 - ItemDoc-Project
   - [单证系统交接文档（新版）](/ItemDoc-Project/单证备案交接文档-新版.md)
